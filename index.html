@@ -6,6 +6,7 @@
   <title>Avishek Poudel | CS PhD Student, University of Memphis</title>
   <meta name="description" content="Avishek Poudel is a computer science PhD student at the University of Memphis working on machine learning for wearable sensors. Research, projects and contact.">
   <link rel="canonical" href="https://www.avishekpoudel.com.np/">
+  <meta name="google-site-verification" content="uDGMOf1z8C00rgn51Fro_R_7oUbF7VMtHdz7bYCDmkw">
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Avishek Poudel">
@@ -22,7 +23,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/icon-180.png">
   <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 
   <!-- Tells Google which Avishek Poudel this is, and which profiles are his. -->
   <script type="application/ld+json">
@@ -30,12 +31,25 @@
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "url": "https://www.avishekpoudel.com.np/",
+    "primaryImageOfPage": "https://www.avishekpoudel.com.np/images/avishek-poudel-portrait.jpg",
     "mainEntity": {
       "@type": "Person",
       "@id": "https://www.avishekpoudel.com.np/#person",
       "name": "Avishek Poudel",
       "url": "https://www.avishekpoudel.com.np/",
-      "image": "https://www.avishekpoudel.com.np/images/share.jpg",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://www.avishekpoudel.com.np/images/avishek-poudel-portrait.jpg",
+          "width": 1200,
+          "height": 1200,
+          "caption": "Avishek Poudel, computer science PhD student at the University of Memphis"
+        },
+        "https://www.avishekpoudel.com.np/images/avishek-poudel-headshot.jpg",
+        "https://www.avishekpoudel.com.np/images/avishek-poudel.webp",
+        "https://www.avishekpoudel.com.np/images/avishek-poudel-outdoors.webp",
+        "https://www.avishekpoudel.com.np/images/avishek-poudel-hills.webp"
+      ],
       "description": "Computer science PhD student at the University of Memphis working on machine learning for wearable sensors.",
       "affiliation": [
         { "@type": "CollegeOrUniversity", "name": "University of Memphis", "url": "https://www.memphis.edu/" },
@@ -168,6 +182,20 @@
         </dl>
       </div>
     </section>
+
+    <section id="photos" class="photos">
+      <h2>Photos</h2>
+      <div class="photo-row">
+        <figure>
+          <img src="images/avishek-poudel-headshot.jpg" width="600" height="600" loading="lazy" alt="Headshot of Avishek Poudel in a black suit and patterned tie">
+          <figcaption>Avishek Poudel, PhD student at the University of Memphis</figcaption>
+        </figure>
+        <figure>
+          <img src="images/avishek-poudel-hills.webp" width="1050" height="1400" loading="lazy" alt="Avishek Poudel outdoors in mirrored sunglasses and a blue striped polo shirt">
+          <figcaption>Avishek outdoors on a clear day</figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
 
   <footer id="contact" class="contact">
@@ -177,6 +205,6 @@
     <p class="fine">© 2026 Avishek Poudel</p>
   </footer>
 
-  <script src="script.js" defer></script>
+  <script src="script.js?v=2" defer></script>
 </body>
 </html>

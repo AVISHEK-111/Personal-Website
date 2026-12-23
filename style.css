@@ -105,7 +105,13 @@ dl { margin-top: 2rem; }
 dl div { display: grid; grid-template-columns: 4rem 1fr; gap: 1rem; padding: .6rem 0; }
 dt { font-weight: 650; font-variant-numeric: tabular-nums; }
 
-.contact { padding: clamp(4rem, 8vw, 7rem) var(--gutter) 2rem; }
+/* Widths follow each photo's shape, so both end up the same height */
+.photo-row { display: flex; gap: 1.5rem; max-width: 56rem; margin-top: 2.5rem; }
+.photo-row figure:nth-child(1) { flex: 1 1 0; }
+.photo-row figure:nth-child(2) { flex: .75 1 0; }
+.photo-row img { width: 100%; }
+
+.contact { background: var(--raised); padding: clamp(4rem, 8vw, 7rem) var(--gutter) 2rem; }
 .contact h2 + p { margin-top: 1rem; }
 .email { display: inline-block; margin-top: 1rem; color: var(--led); font-size: clamp(1.15rem, 3.4vw, 2.5rem); font-weight: 650; letter-spacing: -.01em; overflow-wrap: anywhere; }
 .fine { margin-top: 5rem; font-size: 1rem; color: var(--muted); }
@@ -119,6 +125,7 @@ dt { font-weight: 650; font-variant-numeric: tabular-nums; }
   .hero-text { padding: 2.25rem 0 1.5rem; }
   h1 { font-size: clamp(3rem, 16.5vw, 6rem); }
   .figure { width: 88%; }
+  .photo-row { flex-direction: column; }
   .projects li, .background { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
