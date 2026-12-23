@@ -1,232 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Avishek Poudel | AI & ML Practitioner</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/b351d06937.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avishek Poudel | CS PhD Student, University of Memphis</title>
+  <meta name="description" content="Avishek Poudel is a computer science PhD student at the University of Memphis working on machine learning for wearable sensors. Research, projects and contact.">
+  <link rel="canonical" href="https://www.avishekpoudel.com.np/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Avishek Poudel">
+  <meta property="og:description" content="Computer science PhD student at the University of Memphis, working on machine learning for wearable sensors.">
+  <meta property="og:url" content="https://www.avishekpoudel.com.np/">
+  <meta property="og:image" content="https://www.avishekpoudel.com.np/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="profile:first_name" content="Avishek">
+  <meta property="profile:last_name" content="Poudel">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a1210">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/icon-180.png">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Tells Google which Avishek Poudel this is, and which profiles are his. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://www.avishekpoudel.com.np/",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://www.avishekpoudel.com.np/#person",
+      "name": "Avishek Poudel",
+      "url": "https://www.avishekpoudel.com.np/",
+      "image": "https://www.avishekpoudel.com.np/images/share.jpg",
+      "description": "Computer science PhD student at the University of Memphis working on machine learning for wearable sensors.",
+      "affiliation": [
+        { "@type": "CollegeOrUniversity", "name": "University of Memphis", "url": "https://www.memphis.edu/" },
+        { "@type": "ResearchOrganization", "name": "mDOT Center", "url": "https://mdotcenter.org/" }
+      ],
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Tribhuvan University" },
+      "knowsAbout": ["Machine learning", "Wearable sensors", "Photoplethysmography", "Mobile health"],
+      "sameAs": [
+        "https://www.linkedin.com/in/avishek-poudel-1316a2343/",
+        "https://github.com/AVISHEK-111"
+      ]
+    }
+  }
+  </script>
 </head>
 <body>
-    <!-- Header -->
-    <header id="header">
-        <canvas id="particles"></canvas>   <!-- ← Added this for dots -->
+  <a class="skip" href="#main">Skip to content</a>
 
-        <div class="container">
-            <nav>
-                <div class="logo">Avishek<span>.</span></div>
-                <ul id="sidemenu">
-                    <li><a href="#header">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#services">Expertise</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <i class="fas fa-times" onclick="closemenu()"></i>
-                </ul>
-                <div class="nav-right">
-                    <button id="theme-toggle" class="theme-btn"><i class="fas fa-moon"></i></button>
-                    <i class="fas fa-bars" onclick="openmenu()"></i>
-                </div>
-            </nav>
-
-            <div class="header-text">
-                <p>AI/ML Practitioner &amp; Web Developer</p>
-                <h1>Hello, I'm <span>Avishek Poudel</span><br>from Nepal</h1>
-                <a href="#portfolio" class="btn">View My Work</a>
-            </div>
-        </div>
-    </header>
-
-    <!-- Rest of your code remains 100% unchanged -->
-    <!-- About Section -->
-    <section id="about">
-        <div class="container">
-            <h1 class="sub-title">About Me</h1>
-            <div class="row">
-                <div class="about-col-1">
-                    <img src="images/user.png" alt="Avishek Poudel">
-                </div>
-                <div class="about-col-2">
-                    <p>Recent graduate in Electronics, Communication, and Information Engineering with a strong focus on Machine Learning and Artificial Intelligence. I specialize in developing deep learning models, NLP pipelines, and AI-driven hardware integrations.</p>
-
-                    <div class="tab-titles">
-                        <p class="tab-links active-link" data-tab="skills">Skills</p>
-                        <p class="tab-links" data-tab="experience">Experience</p>
-                        <p class="tab-links" data-tab="education">Education</p>
-                    </div>
-
-                    <div class="tab-contents active-tab" id="skills">
-                        <div class="skills-container">
-                            <div class="skill-item">
-                                <span>AI/ML</span>
-                                <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <span>Web Development</span>
-                                <div class="progress-bar"><div class="progress" style="width: 75%"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <span>Hardware & IoT</span>
-                                <div class="progress-bar"><div class="progress" style="width: 70%"></div></div>
-                            </div>
-                        </div>
-                        <ul class="tech-list">
-                            <li>Python (PyTorch, TensorFlow)</li>
-                            <li>NLP & Model Quantization</li>
-                            <li>Django, Flask, React</li>
-                            <li>Arduino, Raspberry Pi</li>
-                        </ul>
-                    </div>
-
-                    <div class="tab-contents" id="experience">
-                        <ul>
-                            <li><span>2025</span> Oral Presenter, Gandaki University International Conference</li>
-                            <li><span>2023</span> Organizer, CODE WITH COFFEE Web Development Workshop</li>
-                            <li><span>2022</span> Best Bot Design, Battle for Speed Robotics Competition</li>
-                            <li><span>2020</span> Best Performance Award, Fifth Young Scientists Summit</li>
-                        </ul>
-                    </div>
-
-                    <div class="tab-contents" id="education">
-                        <ul>
-                            <li><span>2021 – 2025</span> B.E. Electronics, Communication & Information Engineering (GPA: 3.6)</li>
-                            <li><span>2019 – 2021</span> Higher Secondary Education, Valmiki College (GPA: 3.38)</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services, Portfolio, Contact, Footer remain exactly as you gave -->
-
-    <section id="services">
-        <div class="container">
-            <h1 class="sub-title">My Expertise</h1>
-            <div class="services-list">
-                <div class="service-card">
-                    <i class="fa-solid fa-brain"></i>
-                    <h2>AI/ML Development</h2>
-                    <p>Building custom Deep Learning models, NLP pipelines, and optimizing LLMs through quantization.</p>
-                </div>
-                <div class="service-card">
-                    <i class="fa-solid fa-code"></i>
-                    <h2>Web Development</h2>
-                    <p>Creating full-stack applications and AI-driven web interfaces using Django, Flask, and modern JS frameworks.</p>
-                </div>
-                <div class="service-card">
-                    <i class="fa-solid fa-microchip"></i>
-                    <h2>IoT Solutions</h2>
-                    <p>Designing intelligent hardware systems integrating sensors with real-time AI processing.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="portfolio">
-    <div class="container">
-        <h1 class="sub-title">My Work</h1>
-        <div class="work-list">
-            <div class="work-card">
-                <img src="images/work-1.jpg" alt="AI-Driven Depth Estimation">
-                <div class="work-info">
-                    <h3>AI-Driven Depth Estimation</h3>
-                    <p>Led a team in building a PyTorch system for depth and texture extraction from RGB images for 3D modeling.</p>
-                    <div class="tags">
-                        <span>PyTorch</span><span>Raspberry Pi</span><span>3D Modeling</span>
-                    </div>
-                    <a href="#" class="btn-small">View Project →</a>
-                </div>
-            </div>
-
-            <div class="work-card">
-                <img src="images/work-5.jpg" alt="Medical Intelligence Platform">
-                <div class="work-info">
-                    <h3>Medical Intelligence Platform</h3>
-                    <p>Built a RAG pipeline using Pinecone and LangChain to enable real-time medical queries from private datasets.</p>
-                    <div class="tags">
-                        <span>Generative AI</span><span>RAG</span><span>Pinecone</span>
-                    </div>
-                    <a href="#" class="btn-small">View Project →</a>
-                </div>
-            </div>
-
-            <div class="work-card">
-                <img src="images/work-6.jpg" alt="GPT SLM & Quantization">
-                <div class="work-info">
-                    <h3>GPT SLM & Quantization</h3>
-                    <p>Developed a 6-layer Transformer from scratch and implemented Salience-Aware Quantization (2-bit to 4-bit).</p>
-                    <div class="tags">
-                        <span>Transformers</span><span>Quantization</span><span>PyTorch</span>
-                    </div>
-                    <a href="#" class="btn-small">View Project →</a>
-                </div>
-            </div>
-
-            <div class="work-card">
-                <img src="images/work-4.jpg" alt="Multi-Agent Research Assistant"> 
-                <div class="work-info">
-                    <h3>Multi-Agent Research Assistant</h3>
-                    <p>Designed a collaborative LLM system using AutoGen to automate literature exploration and research tasks.</p>
-                    <div class="tags">
-                        <span>AutoGen</span><span>Multi-Agent Systems</span><span>LLMs</span>
-                    </div>
-                    <a href="#" class="btn-small">View Project →</a>
-                </div>
-            </div>
-
-            <div class="work-card">
-                <img src="images/work-3.png" alt="Accident Alert System"> 
-                <div class="work-info">
-                    <h3>Accident Alert System</h3>
-                    <p>Developed a hardware-based detection system using Arduino, GPS, and GSM modules for automated emergency alerts.</p>
-                    <div class="tags">
-                        <span>IoT</span><span>Arduino</span><span>Embedded Systems</span>
-                    </div>
-                    <a href="#" class="btn-small">View Project →</a>
-                </div>
-            </div>
-        </div>
-        <a href="#" class="btn">See More Projects</a>
+  <header class="hero">
+    <nav class="nav" aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hero-text">
+      <h1>Avishek Poudel</h1>
+      <p class="lede">I’m a PhD student in computer science at the University of Memphis. I work on machine learning for wearable sensors, and right now I’m trying to measure breathing from the wrist.</p>
+      <ul class="links">
+        <li><a href="https://github.com/AVISHEK-111" rel="me">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/avishek-poudel-1316a2343/" rel="me">LinkedIn</a></li>
+        <li><a href="images/CV.pdf">CV (PDF)</a></li>
+      </ul>
     </div>
-</section>
+    <div class="figure">
+      <img class="portrait" src="images/avishek-poudel.webp" width="900" height="1278" alt="Avishek Poudel in a navy suit and tie" fetchpriority="high">
+    </div>
+  </header>
 
-    <section id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="contact-left">
-                    <h1 class="sub-title">Get In Touch</h1>
-                    <p><i class="fa-solid fa-paper-plane"></i> avishek.poudel.7777@gmail.com</p>
-                    <p><i class="fa-solid fa-phone"></i> +977-9845923008</p>
-                    <div class="social-icons">
-                        <a href="#" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
-                        <a href="#" target="_blank"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                    <a href="images/CV.pdf" download class="btn btn2">Download CV</a>
-                </div>
+  <main id="main">
+    <section id="research" class="research">
+      <h2>Research</h2>
 
-                <div class="contact-right">
-                    <form name="submit-to-google-sheet">
-                        <input type="text" name="Name" placeholder="Your Name" required>
-                        <input type="email" name="Email" placeholder="Your Email" required>
-                        <textarea name="Message" rows="6" placeholder="Your Message" required></textarea>
-                        <button type="submit" class="btn btn2">Send Message</button>
-                    </form>
-                    <span id="msg"></span>
-                </div>
-            </div>
+      <div class="prose">
+        <p>A smartwatch shines green light into the skin and measures how much comes back. The result, called PPG, is mostly your pulse. Breathing leaves fainter marks on it: the baseline drifts, some beats get taller, and the gaps between beats stretch and shrink.</p>
+        <p>My research asks whether a model can use those marks, along with wrist motion, to recover the full breathing wave. Today that usually takes a belt around the chest.</p>
+        <p>I’m advised by Professor Santosh Kumar and work with the <a href="https://mdotcenter.org/">mDOT Center</a>. I was a poster presenter at its <a href="https://mdotcenter.org/news-events/events/2026-mdot-annual-meeting/">2026 annual meeting</a> in Los Angeles.</p>
+      </div>
+
+      <figure class="signal">
+        <div class="trace">
+          <p>What the wrist sensor sees</p>
+          <svg viewBox="0 0 1000 200" preserveAspectRatio="none" role="img" aria-label="Simulated pulse signal whose height and baseline rise and fall with breathing"><path id="pulse"/></svg>
         </div>
+        <div class="trace">
+          <p>The breathing hidden inside it</p>
+          <svg viewBox="0 0 1000 110" preserveAspectRatio="none" role="img" aria-label="Simulated breathing wave"><path id="breath"/></svg>
+        </div>
+        <div class="control">
+          <label for="rate">Breathing rate</label>
+          <input id="rate" type="range" min="6" max="26" value="12">
+          <output id="rate-out" for="rate">12 breaths a minute</output>
+        </div>
+        <figcaption>Thirty seconds of simulated signal. Move the slider and watch the heartbeats change with the breathing.</figcaption>
+      </figure>
     </section>
 
-    <footer style="text-align: center; padding: 60px 20px 40px; background: #0a0a0a; border-top: 1px solid #222;">
-        <div class="container">
-            <p style="font-size: 1.05rem; color: #888;">
-                © 2026 Avishek Poudel. Made with <i class="fa-solid fa-heart" style="color: #e74c3c;"></i> in Nepal
-            </p>
-        </div>
-    </footer>
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li>
+          <h3>Depth and texture from a single photo</h3>
+          <div>
+            <p>Led a team of four building a system that turns an ordinary photo into depth and texture maps, then a downloadable 3D model. We made our own datasets because no complete one existed.</p>
+            <p class="tools">PyTorch, Blender, Raspberry Pi</p>
+          </div>
+        </li>
+        <li>
+          <h3><a href="https://github.com/AVISHEK-111/Building-Small-Language-Model">A small GPT, built from scratch</a></h3>
+          <div>
+            <p>Wrote and trained a 6-layer transformer on the TinyStories dataset, then shrank it with salience-aware quantization to between 2 and 4 bits.</p>
+            <p class="tools">PyTorch, tiktoken</p>
+          </div>
+        </li>
+        <li>
+          <h3><a href="https://github.com/AVISHEK-111/Medical-Intelligence-Platform-Generative-AI-and-RAG-Pipeline">Medical question answering over private documents</a></h3>
+          <div>
+            <p>A web app that answers medical questions by first retrieving the relevant passages from a private set of PDFs.</p>
+            <p class="tools">LangChain, Pinecone, Flask, AWS</p>
+          </div>
+        </li>
+        <li>
+          <h3><a href="https://github.com/AVISHEK-111/DiFrauD-detector">Deceptive text detector</a></h3>
+          <div>
+            <p>Fine-tuned DistilBERT to flag fake news, job scams, phishing and four other kinds of deceptive text, using a dataset of more than 95,000 samples.</p>
+            <p class="tools">Python, DistilBERT</p>
+          </div>
+        </li>
+        <li>
+          <h3>Multi-agent research assistant</h3>
+          <div>
+            <p>A group of language model agents with separate roles that search for papers and summarize them together.</p>
+            <p class="tools">AutoGen</p>
+          </div>
+        </li>
+        <li>
+          <h3>Accident alert system</h3>
+          <div>
+            <p>A device that detects a crash, finds its location and texts an emergency contact automatically.</p>
+            <p class="tools">Arduino, GPS, GSM, accelerometer</p>
+          </div>
+        </li>
+      </ul>
+      <p class="more"><a href="https://github.com/AVISHEK-111?tab=repositories">See all repositories on GitHub</a></p>
+    </section>
 
-    <script src="script.js"></script>
+    <section id="about" class="background">
+      <img src="images/avishek-poudel-outdoors.webp" width="900" height="1200" loading="lazy" alt="Avishek Poudel sitting outdoors in sunglasses, wearing a wristwatch">
+      <div>
+        <h2>About me</h2>
+        <p>I’m currently a PhD student in computer science at the University of Memphis, where I started in fall 2026.</p>
+        <p>I’m from Nepal. Before Memphis, I studied electronics, communication and information engineering at Pashchimanchal Campus in Pokhara, part of Tribhuvan University.</p>
+        <dl>
+          <div><dt>Now</dt><dd>PhD student in computer science, University of Memphis</dd></div>
+          <div><dt>2025</dt><dd>B.E. in electronics, communication and information engineering, Tribhuvan University</dd></div>
+          <div><dt>2025</dt><dd>Oral presenter, Gandaki University International Conference</dd></div>
+          <div><dt>2023</dt><dd>Organizer, Code with Coffee web development workshop</dd></div>
+          <div><dt>2022</dt><dd>Best Bot Design, Battle for Speed robotics competition</dd></div>
+          <div><dt>2020</dt><dd>Best Performance Award, Fifth Young Scientists Summit</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact">
+    <h2>Get in touch</h2>
+    <p>Email is best, whether it’s about research, a project or a question.</p>
+    <p><a class="email" href="mailto:avishek.poudel.7777@gmail.com">avishek.poudel.7777@gmail.com</a></p>
+    <p class="fine">© 2026 Avishek Poudel</p>
+  </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
